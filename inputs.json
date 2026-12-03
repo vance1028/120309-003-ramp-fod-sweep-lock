@@ -1,0 +1,169 @@
+{
+  "sweep": [
+    {
+      "id": "a1",
+      "unit": "old",
+      "boot": "x",
+      "line": "L1",
+      "at": 9
+    },
+    {
+      "id": "a2",
+      "unit": "new",
+      "boot": "y",
+      "covered": [
+        "R-east"
+      ],
+      "blocked": [
+        "R-west"
+      ],
+      "at": 12
+    },
+    {
+      "id": "a3",
+      "unit": "old",
+      "boot": "x",
+      "line": "L2",
+      "at": 11
+    },
+    {
+      "id": "a4",
+      "unit": "new",
+      "boot": "y",
+      "covered": [
+        "R-east-walk"
+      ],
+      "blocked": [],
+      "at": 18
+    }
+  ],
+  "survey": [
+    {
+      "line": "L1",
+      "sector": "L"
+    },
+    {
+      "line": "L2",
+      "sector": "R-east"
+    }
+  ],
+  "tools": [
+    {
+      "id": "t1",
+      "sector": "R-west",
+      "kind": "issued",
+      "tool": "T8"
+    },
+    {
+      "id": "t2",
+      "sector": "R-west",
+      "slot": "A8",
+      "kind": "present"
+    },
+    {
+      "id": "t3",
+      "sector": "L",
+      "kind": "located",
+      "tool": "T8",
+      "at": 15
+    }
+  ],
+  "barriers": [
+    {
+      "id": "b1",
+      "sector": "R-west",
+      "kind": "isolated",
+      "at": 7
+    },
+    {
+      "id": "b2",
+      "sector": "L",
+      "kind": "removed",
+      "at": 17
+    },
+    {
+      "id": "b3",
+      "sector": "R-east-walk",
+      "kind": "removed",
+      "at": 19
+    },
+    {
+      "id": "b4",
+      "sector": "R-west",
+      "kind": "isolated",
+      "at": 20
+    }
+  ],
+  "handoff": [
+    {
+      "id": "h1",
+      "sector": "L",
+      "kind": "received",
+      "at": 18
+    },
+    {
+      "id": "h2",
+      "sector": "R-east-walk",
+      "kind": "verified-route",
+      "at": 19
+    }
+  ],
+  "sites": [
+    {
+      "id": "L",
+      "entrance": "independent"
+    },
+    {
+      "id": "R-east",
+      "entrance": "joint"
+    },
+    {
+      "id": "R-west",
+      "entrance": "joint"
+    },
+    {
+      "id": "R-east-walk",
+      "entrance": "side",
+      "parent": "R-east"
+    }
+  ],
+  "routes": [
+    {
+      "id": "corridor",
+      "sectors": [
+        "R-east",
+        "R-west"
+      ],
+      "gate": "joint"
+    },
+    {
+      "id": "walk",
+      "sectors": [
+        "R-east"
+      ],
+      "gate": "side"
+    }
+  ],
+  "workOrders": [
+    {
+      "id": "J1",
+      "zones": [
+        "R-east",
+        "R-west"
+      ],
+      "kind": "maintenance"
+    },
+    {
+      "id": "J2",
+      "zones": [
+        "R-east"
+      ],
+      "kind": "requested",
+      "routes": [
+        "corridor",
+        "walk"
+      ],
+      "at": 16
+    }
+  ]
+}
