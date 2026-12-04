@@ -1,0 +1,27 @@
+{
+  "sweep": [
+    { "id": "n1", "unit": "new", "boot": "z", "covered": ["N-walk"], "blocked": [], "at": 8 },
+    { "id": "n2", "unit": "new", "boot": "z", "covered": [], "blocked": ["N-north"], "at": 10 }
+  ],
+  "survey": [],
+  "tools": [
+    { "id": "n-t1", "sector": "N-north", "kind": "issued", "tool": "K2" }
+  ],
+  "barriers": [
+    { "id": "nb1", "sector": "N-north", "kind": "isolated", "at": 6 },
+    { "id": "nb2", "sector": "N-south", "kind": "isolated", "at": 7 },
+    { "id": "nb3", "sector": "N-walk", "kind": "removed", "at": 9 }
+  ],
+  "handoff": [],
+  "sites": [
+    { "id": "N-north", "entrance": "joint" },
+    { "id": "N-south", "entrance": "joint" },
+    { "id": "N-walk", "entrance": "side", "parent": "N-north" },
+    { "id": "N-standalone", "entrance": "independent" }
+  ],
+  "routes": [
+    { "id": "n-corridor", "sectors": ["N-north", "N-south"], "gate": "joint" },
+    { "id": "n-walk", "sectors": ["N-north"], "gate": "side" }
+  ],
+  "workOrders": []
+}
